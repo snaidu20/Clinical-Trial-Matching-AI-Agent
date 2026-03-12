@@ -1,0 +1,56 @@
+========================================================================
+           TRIALMATCHAI — CLINICAL TRIAL MATCHING REPORT
+========================================================================
+Patient ID : PAT000000
+Age / Gender / BMI : 67 yrs / M / BMI 31.5
+Primary Diagnoses  : Obesity
+Comorbidities      : Atrial Fibrillation, Sleep Apnea
+Key Labs : eGFR=80  HbA1c=7.0  Hgb=13.1  Cr=0.67
+
+TOP 5 TRIAL MATCHES (5 candidates ranked):
+------------------------------------------------------------------------
+
+  #1  NCT05044208  |  N/A  |  RECRUITING
+       Echocardiographic Predictors of Atrial Fibrillation
+       Eligibility Score : 0.212  (Low)
+       Assessment : Weak candidate — several criteria may not be met
+         [+] Age 67 is within trial range 18–99
+         [+] Gender (M) meets trial requirement (ALL)
+         [+] Matching condition(s): Atrial Fibrillation
+
+  #2  NCT05540587  |  PHASE2  |  RECRUITING
+       Efficacy and Safety of Edoxaban in Patients With Atrial Fibrillation and Mitral 
+       Eligibility Score : 0.155  (Very Low)
+       Assessment : Unlikely eligible — major criteria not met
+         [+] Age 67 is within trial range 19–79
+         [+] Gender (M) meets trial requirement (ALL)
+         [+] Matching condition(s): Atrial Fibrillation
+
+  #3  NCT06699342  |  NA  |  RECRUITING
+       Pacing of Left Bundle Branch Area and Atroventricular Node ablatIon in Patients 
+       Eligibility Score : 0.027  (Very Low)
+       Assessment : Unlikely eligible — major criteria not met
+         [+] Age 67 is within trial range 65–99
+         [+] Gender (M) meets trial requirement (ALL)
+         [+] Matching condition(s): Atrial Fibrillation (AF)
+
+  #4  NCT06500988  |  NA  |  RECRUITING
+       Mobile Health Technology-Enabled AFib Management
+       Eligibility Score : 0.024  (Very Low)
+       Assessment : Unlikely eligible — major criteria not met
+         [+] Age 67 is within trial range 18–99
+         [+] Gender (M) meets trial requirement (ALL)
+         [+] Matching condition(s): Atrial Fibrillation
+
+  #5  NCT04267159  |  NA  |  RECRUITING
+       Acute Atrial Fibrillation and Flutter Treated Electively
+       Eligibility Score : 0.024  (Very Low)
+       Assessment : Unlikely eligible — major criteria not met
+         [+] Age 67 is within trial range 18–99
+         [+] Gender (M) meets trial requirement (ALL)
+         [+] Matching condition(s): Atrial Fibrillation
+
+========================================================================
+DISCLAIMER: This report is AI-generated for research purposes only.
+All clinical decisions must be made by qualified healthcare professionals.
+========================================================================

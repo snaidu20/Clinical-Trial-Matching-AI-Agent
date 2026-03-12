@@ -1,0 +1,17 @@
+{
+  "n_trials": 443,
+  "n_patients": 1000,
+  "n_pairs": 15000,
+  "positive_rate": 0.0335,
+  "feature_dim": 78,
+  "best_model": "gradient_boosting",
+  "best_roc_auc": 0.9948,
+  "best_f1": 0.7895,
+  "retrieval": {
+    "recall@5": 0.0767,
+    "recall@10": 0.17,
+    "recall@20": 0.3433,
+    "mrr": 0.062,
+    "n_evaluated": 300
+  }
+}

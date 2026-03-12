@@ -1,0 +1,4 @@
+model_name,train_size,test_size,precision,recall,f1,roc_auc,avg_precision,model_path
+logistic_regression,12000,3000,0.4009,0.89,0.5528,0.9751,0.499,C:\Users\Saikumar Reddy Naidu\Desktop\trialmatch-ai\models/logistic_regression.pkl
+random_forest,12000,3000,0.5079,0.97,0.6667,0.991,0.7621,C:\Users\Saikumar Reddy Naidu\Desktop\trialmatch-ai\models/random_forest.pkl
+gradient_boosting,12000,3000,0.8333,0.75,0.7895,0.9948,0.8831,C:\Users\Saikumar Reddy Naidu\Desktop\trialmatch-ai\models/gradient_boosting.pkl
